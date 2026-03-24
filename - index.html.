@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Fale no WhatsApp</title>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18036490373"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    // Configuração da tag global
+    gtag('config', 'AW-18036490373');
+  </script>
+</head>
+<body>
+  <h1>Carta Contemplada</h1>
+  <p>Consórcio já contemplado, pronto para uso.</p>
+
+  <!-- Botão WhatsApp com conversão -->
+  <a href="https://wa.me/5511940048513" 
+     onclick="gtag('event', 'conversion', {'send_to': 'AW-18036490373/XXXXX'});" 
+     style="display:inline-block; padding:15px; background-color:#25D366; color:white; text-decoration:none; border-radius:5px; font-size:18px;">
+     Fale no WhatsApp
+  </a>
+
+</body>
+</html>
